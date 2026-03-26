@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Contáctanos - ELOHANU</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    width: 85%;
+    max-width: 1100px;
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(0,0,0,0.8);
+}
+
+/* LADO IZQUIERDO */
+.left {
+    width: 40%;
+    padding: 40px;
+    background: linear-gradient(180deg, #c68958, #8b5e3c);
+}
+
+.left h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.left p {
+    margin-bottom: 30px;
+    color: #f5e6d8;
+}
+
+/* INFO CONTACTO */
+.info {
+    margin-bottom: 20px;
+}
+
+.info strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* LADO DERECHO */
+.right {
+    width: 60%;
+    padding: 40px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(198,137,88,0.3);
+    outline: none;
+    background: rgba(255,255,255,0.05);
+    color: white;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #aaa;
+}
+
+/* BOTÓN */
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #c68958, #a86d3f);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(198,137,88,0.5);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- INFORMACIÓN -->
+    <div class="left">
+        <h1>Contáctanos</h1>
+        <p>Estamos listos para ayudarte a optimizar tus finanzas y hacer crecer tu negocio.</p>
+
+        <div class="info">
+            <strong>📍 Dirección</strong>
+            <span>Cúcuta, Norte de Santander</span>
+        </div>
+
+        <div class="info">
+            <strong>📞 Teléfono</strong>
+            <span>+57 300 123 4567</span>
+        </div>
+
+        <div class="info">
+            <strong>📧 Email</strong>
+            <span>contacto@elohanu.com</span>
+        </div>
+
+        <div class="info">
+            <strong>🕒 Horario</strong>
+            <span>Lunes a Viernes: 8:00 AM - 6:00 PM</span>
+        </div>
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="right">
+        <form>
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <input type="text" placeholder="Asunto">
+            <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
